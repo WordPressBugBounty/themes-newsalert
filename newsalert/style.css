@@ -2,7 +2,7 @@
 Theme Name: 	   NewsAlert
 Text Domain: 	   newsalert
 Template: 			newsmunch
-Version:            1.0.99
+Version:            1.1
 Tested up to:       7.2
 Requires at least:  4.7
 Requires PHP:       7.0
@@ -767,5 +767,9 @@ table.wc-block-cart-items .wc-block-cart-items__header th {
 }
 
 .wp-block-comments.has-background {
+    padding: 1rem;
+}
+
+.wp-block-tab-panels.has-background {
     padding: 1rem;
 }
